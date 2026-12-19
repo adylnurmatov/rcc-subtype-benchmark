@@ -1,0 +1,26 @@
+method,status,n,errors
+Wang 2017,unchanged,817,28
+Wang 2017,reclassified,16,10
+Wang 2017,not retained,60,13
+Wang 2017,error equals revised label,51,9
+Khatibi 2022,unchanged,817,30
+Khatibi 2022,reclassified,16,9
+Khatibi 2022,not retained,60,13
+Khatibi 2022,error equals revised label,52,9
+Zararsız 2017,unchanged,817,27
+Zararsız 2017,reclassified,16,10
+Zararsız 2017,not retained,60,11
+Zararsız 2017,error equals revised label,48,10
+Marquardt 2021,unchanged,817,34
+Marquardt 2021,reclassified,16,9
+Marquardt 2021,not retained,60,11
+Marquardt 2021,error equals revised label,54,9
+LR-1000,unchanged,817,27
+LR-1000,reclassified,16,6
+LR-1000,not retained,60,8
+LR-1000,error equals revised label,41,6
+Balanced ensemble,unchanged,817,26
+Balanced ensemble,reclassified,16,8
+Balanced ensemble,not retained,60,8
+Balanced ensemble,error equals revised label,42,8
+consistent errors (>=4 of 6 models),all,42,18

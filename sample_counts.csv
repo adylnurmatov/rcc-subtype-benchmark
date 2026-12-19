@@ -1,0 +1,5 @@
+subtype,Additional - New Primary,Primary Tumor,Solid Tissue Normal,All
+KICH,0,66,25,91
+KIRC,1,537,72,610
+KIRP,1,290,32,323
+All,2,893,129,1024
