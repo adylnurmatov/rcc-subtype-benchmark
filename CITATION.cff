@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "rcc-subtype-benchmark: a leakage-free benchmark of renal cell carcinoma subtype classifiers on TCGA RNA-seq"
+authors:
+  - family-names: Nurmatov
+    given-names: Adyl
+    affiliation: "Department of Computer Science, Faculty of Engineering and Informatics, Ala-Too International University"
+  - family-names: Gaso
+    given-names: Mekia Shigute
+    affiliation: "Department of Computer Science, Faculty of Engineering and Informatics, Ala-Too International University"
+    orcid: "https://orcid.org/0009-0000-1748-4927"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/adylnurmatov/rcc-subtype-benchmark"
