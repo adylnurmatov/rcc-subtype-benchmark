@@ -52,7 +52,7 @@ Locally: `pip install -r requirements.txt` and run the notebook with Jupyter.
 
 ## Citation
 
-See `CITATION.cff`. Archived version: Zenodo, doi: 10.5281/zenodo.XXXXXXX (to be updated after the first release).
+See `CITATION.cff`.
 
 ## License
 
