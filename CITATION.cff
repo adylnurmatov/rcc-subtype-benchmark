@@ -10,6 +10,7 @@ authors:
     affiliation: "Department of Computer Science, Faculty of Engineering and Informatics, Ala-Too International University"
     orcid: "https://orcid.org/0009-0000-1748-4927"
 version: 1.0.0
+doi: 10.5281/zenodo.25446489
 date-released: 2026-12-20
 license: MIT
 repository-code: "https://github.com/adylnurmatov/rcc-subtype-benchmark"

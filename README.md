@@ -3,6 +3,8 @@
 Code and results for **"A Leakage-Free Benchmark of Renal Cell Carcinoma Subtype Classifiers on TCGA RNA-seq with Pathology-Revised Labels"**
 (Adyl Nurmatov, Mekia Shigute Gaso, Ala-Too International University, 2026).
 
+Archived release: [doi:10.5281/zenodo.25446489](https://doi.org/10.5281/zenodo.25446489)
+
 ## What is here
 
 | Path | Content |
@@ -16,7 +18,7 @@ Code and results for **"A Leakage-Free Benchmark of Renal Cell Carcinoma Subtype
 * Source: NCI Genomic Data Commons, projects TCGA-KIRC, TCGA-KIRP, TCGA-KICH; data type *Gene Expression Quantification*; workflow *STAR – Counts*; values `fpkm_unstranded`, transformed as log2(FPKM+1).
 * GDC **Data Release 46.0** (August 10, 2026), queried on **2026-12-19** (`results/gdc_status.json`).
 * 1,024 samples × 60,660 genes (the dimensions of UCI data set 892): 893 primary tumours, 129 solid tissue normal, 2 additional new primary tumours (1 KIRC, 1 KIRP); 889 patients, 57 tissue source sites (`results/sample_counts.csv`, `results/metadata.csv`).
-* Pathology-revised labels (protocol E): Table S1 of Ricketts et al., *Cell Reports* 23(1):313–326, 2018 (CC BY). The labels used are in `results/revised_labels_used.csv`.
+* Pathology-revised labels (protocol E): Table S1 of Ricketts et al., *Cell Reports* 23(1):313–326.e5, 2018 (CC BY). The labels used are in `results/revised_labels_used.csv`.
 
 ## Methods and protocols
 
@@ -24,19 +26,19 @@ Published methods (re-implemented): Wang 2017, Khatibi 2022, Zararsız 2017, Mar
 Reference models: **LR-1000** (L2 logistic regression on 1,000 genes selected inside training) and a **balanced ensemble** (LR + RBF-SVM + extremely randomised trees). Training-label cleaning is evaluated only in the ablation.
 
 * **A** – 893 tumours, 5-fold CV grouped by patient, 10 repetitions (95% CIs)
-* **B** – whole hospitals held out (4 folds), 5 random assignments
+* **B** – whole hospitals held out (4 folds), 5 different hospital-to-fold assignments
 * **C** – the setting of each original study
 * **D** – ablation
 * **E** – pathology-revised labels
 
-Statistics: corrected resampled t-test (Nadeau & Bengio 2003) and exact McNemar test.
+Statistics: corrected resampled t-test (Nadeau & Bengio 2003) and exact McNemar test, with Holm adjustment within each family of comparisons (`results/tests.csv`, columns `*_holm`). After adjustment no corrected t-test is significant.
 
 ## Main results (protocol A, accuracy, mean [95% CI])
 
 | Method | Accuracy | Balanced accuracy |
 |---|---|---|
-| LR-1000 | 95.5 [95.3, 95.8] | 94.4 |
-| Balanced ensemble | 95.4 [95.2, 95.6] | 94.4 |
+| LR-1000 | 95.5 [95.2, 95.7] | 94.4 |
+| Balanced ensemble | 95.4 [95.1, 95.6] | 94.4 |
 | Zararsız 2017 | 94.5 [94.4, 94.7] | 93.7 |
 | Wang 2017 | 94.5 [94.3, 94.6] | 93.5 |
 | Khatibi 2022 | 94.3 [94.1, 94.6] | 93.1 |
