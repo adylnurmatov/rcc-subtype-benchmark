@@ -1,0 +1,4 @@
+status,n,removed_at_least_once,removed_in_majority,mean_removal_rate,share_of_all_removals,fisher_p_vs_unchanged
+not retained,60,12,7,0.1075,0.22532751091703057,0.0005096824508010574
+reclassified,16,9,5,0.334375,0.1868995633187773,2.2502560483339498e-05
+unchanged,817,39,16,0.02059363525091799,0.5877729257641922,

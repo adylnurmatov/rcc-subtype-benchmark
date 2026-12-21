@@ -1,0 +1,23 @@
+training,method,n,acc,acc_lo,acc_hi,bal_acc,recall_KIRC,n_KIRC,recall_KIRP,n_KIRP,recall_KICH,n_KICH,mcnemar_b,mcnemar_c,p_mcnemar
+project labels,Wang 2017,11,0.9090909090909091,0.7272727272727273,1.0,0.75,,0.0,1.0,9.0,0.5,2.0,,,
+project labels,Khatibi 2022,11,1.0,1.0,1.0,1.0,,0.0,1.0,9.0,1.0,2.0,,,
+project labels,Zararsız 2017,11,0.9090909090909091,0.7272727272727273,1.0,0.75,,0.0,1.0,9.0,0.5,2.0,,,
+project labels,Marquardt 2021,11,0.8181818181818182,0.5454545454545454,1.0,0.5,,0.0,1.0,9.0,0.0,2.0,,,
+project labels,LR-1000,11,0.7272727272727273,0.45454545454545453,1.0,0.4444444444444444,,0.0,0.8888888888888888,9.0,0.0,2.0,,,
+project labels,Balanced ensemble,11,0.7272727272727273,0.45454545454545453,1.0,0.4444444444444444,,0.0,0.8888888888888888,9.0,0.0,2.0,,,
+project labels,McNemar LR-1000 vs Wang 2017,2,,,,,,,,,,,0.0,2.0,0.5
+project labels,McNemar LR-1000 vs Khatibi 2022,3,,,,,,,,,,,0.0,3.0,0.25
+project labels,McNemar LR-1000 vs Zararsız 2017,2,,,,,,,,,,,0.0,2.0,0.5
+project labels,McNemar LR-1000 vs Marquardt 2021,1,,,,,,,,,,,0.0,1.0,1.0
+project labels,McNemar LR-1000 vs Balanced ensemble,0,,,,,,,,,,,0.0,0.0,1.0
+revised labels,Wang 2017,11,0.9090909090909091,0.7272727272727273,1.0,0.75,,0.0,1.0,9.0,0.5,2.0,,,
+revised labels,Khatibi 2022,11,1.0,1.0,1.0,1.0,,0.0,1.0,9.0,1.0,2.0,,,
+revised labels,Zararsız 2017,11,1.0,1.0,1.0,1.0,,0.0,1.0,9.0,1.0,2.0,,,
+revised labels,Marquardt 2021,11,1.0,1.0,1.0,1.0,,0.0,1.0,9.0,1.0,2.0,,,
+revised labels,LR-1000,11,0.9090909090909091,0.7272727272727273,1.0,0.9444444444444444,,0.0,0.8888888888888888,9.0,1.0,2.0,,,
+revised labels,Balanced ensemble,11,0.9090909090909091,0.7272727272727273,1.0,0.9444444444444444,,0.0,0.8888888888888888,9.0,1.0,2.0,,,
+revised labels,McNemar LR-1000 vs Wang 2017,2,,,,,,,,,,,1.0,1.0,1.0
+revised labels,McNemar LR-1000 vs Khatibi 2022,1,,,,,,,,,,,0.0,1.0,1.0
+revised labels,McNemar LR-1000 vs Zararsız 2017,1,,,,,,,,,,,0.0,1.0,1.0
+revised labels,McNemar LR-1000 vs Marquardt 2021,1,,,,,,,,,,,0.0,1.0,1.0
+revised labels,McNemar LR-1000 vs Balanced ensemble,0,,,,,,,,,,,0.0,0.0,1.0

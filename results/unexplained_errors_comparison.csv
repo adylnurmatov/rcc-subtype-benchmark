@@ -1,0 +1,57 @@
+feature,value,unexplained,correct,n_unexplained,n_correct,p
+purity_absolute,median,0.58,0.62,21,774,0.1889096953375129
+purity_absolute,median within KICH,0.635,0.865,4,50,0.00401861178015389
+purity_absolute,median within KIRC,0.6,0.55,11,466,0.2066220551879041
+purity_absolute,median within KIRP,0.48,0.78,6,258,0.005842240091908838
+ploidy_absolute,median,1.98,2.03,21,774,0.11570008779226797
+ploidy_absolute,median within KICH,1.9,1.63,4,50,0.03873160358671998
+ploidy_absolute,median within KIRC,2.03,2.0,11,466,0.7322635079023131
+ploidy_absolute,median within KIRP,1.9649999999999999,2.15,6,258,0.003732064329397749
+gdc_morphology,8310/3,11.0,415.0,24,808,0.6804935921726409
+gdc_morphology,8260/3,6.0,228.0,24,808,0.8217247299436381
+gdc_morphology,8317/3,4.0,47.0,24,808,0.053443274338501115
+gdc_morphology,Not Reported,1.0,70.0,24,808,0.7135002166340493
+gdc_morphology,8312/3,1.0,12.0,24,808,0.31841087310876637
+gdc_morphology,8140/3,1.0,12.0,24,808,0.31841087310876637
+ricketts_pathologic_stage,Stage I,11.0,404.0,24,808,0.8364566012803867
+ricketts_pathologic_stage,Stage II,5.0,88.0,24,808,0.17524029939074884
+ricketts_pathologic_stage,Stage IV,5.0,85.0,24,808,0.16876932877898113
+ricketts_pathologic_stage,Stage III,2.0,176.0,24,808,0.13416043650094722
+ricketts_pathologic_stage,[Not Available],1.0,23.0,24,808,0.5096005432285513
+ricketts_mRNA Cluster,3,9.0,132.0,24,808,0.011886393559359417
+ricketts_mRNA Cluster,4,7.0,22.0,24,808,6.758077766454897e-06
+ricketts_mRNA Cluster,1,4.0,408.0,24,808,0.0013419461433644576
+ricketts_mRNA Cluster,2,3.0,53.0,24,808,0.2151711755979184
+ricketts_mRNA Cluster,5,1.0,52.0,24,808,1.0
+ricketts_miRNA Cluster,2,8.0,84.0,24,808,0.002729602862839744
+ricketts_miRNA Cluster,5,4.0,56.0,24,808,0.08747673908613211
+ricketts_miRNA Cluster,1,4.0,173.0,24,808,0.8004024198719127
+ricketts_miRNA Cluster,6,4.0,171.0,24,808,0.8001505337475472
+ricketts_miRNA Cluster,3,2.0,122.0,24,808,0.5604015331787203
+ricketts_miRNA Cluster,4,2.0,140.0,24,808,0.4062150322706683
+ricketts_Methylation Cluster,3,15.0,335.0,24,808,0.05696466958121966
+ricketts_Methylation Cluster,2,5.0,200.0,24,808,0.8121487105122794
+ricketts_Methylation Cluster,1,4.0,223.0,24,808,0.3514752838628993
+ricketts_year_of_initial_pathologic_diagnosis,2007,4.0,80.0,24,808,0.29191584804725984
+ricketts_year_of_initial_pathologic_diagnosis,2005,3.0,84.0,24,808,0.7315429249404406
+ricketts_year_of_initial_pathologic_diagnosis,2013,3.0,42.0,24,808,0.13523122769487225
+ricketts_year_of_initial_pathologic_diagnosis,2010,3.0,76.0,24,808,0.4907266918245767
+ricketts_year_of_initial_pathologic_diagnosis,2006,2.0,97.0,24,808,1.0
+ricketts_year_of_initial_pathologic_diagnosis,2004,2.0,83.0,24,808,1.0
+ricketts_year_of_initial_pathologic_diagnosis,2011,2.0,48.0,24,808,0.6504195448256438
+ricketts_year_of_initial_pathologic_diagnosis,2003,2.0,48.0,24,808,0.6504195448256438
+ricketts_year_of_initial_pathologic_diagnosis,2008,2.0,45.0,24,808,0.6406900381170314
+ricketts_year_of_initial_pathologic_diagnosis,2012,1.0,64.0,24,808,1.0
+ricketts_neoplasm_histologic_grade,nan,11.0,336.0,24,808,0.6801587051995509
+ricketts_neoplasm_histologic_grade,G2,6.0,201.0,24,808,1.0
+ricketts_neoplasm_histologic_grade,G3,4.0,192.0,24,808,0.625015889836826
+ricketts_neoplasm_histologic_grade,G4,2.0,65.0,24,808,1.0
+ricketts_neoplasm_histologic_grade,G1,1.0,11.0,24,808,0.2978604471723471
+ricketts_percent_tumor_sarcomatoid,nan,20.0,758.0,24,808,0.06378260187258508
+ricketts_percent_tumor_sarcomatoid,[Not Available],3.0,50.0,24,808,0.19226597481956179
+ricketts_percent_tumor_sarcomatoid,90,1.0,0.0,24,808,0.028846153846153848
+ricketts_presence_of_sarcomatoid_features,nan,20.0,758.0,24,808,0.06378260187258508
+ricketts_presence_of_sarcomatoid_features,[Not Available],2.0,16.0,24,808,0.09212076870458903
+ricketts_presence_of_sarcomatoid_features,YES,2.0,1.0,24,808,0.002352843754914131
+hospital with < 10 tumours,yes,5.0,132.0,24,808,0.5748547867638172
+hospitals,distinct hospitals / max per hospital,18.0,3.0,24,808,

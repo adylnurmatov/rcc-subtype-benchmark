@@ -1,0 +1,961 @@
+arm,method,repeat,barcode,project,revised,pred
+A-original-same-tumours,Wang 2017,0,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,0,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,0,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,0,TCGA-AK-3465-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,0,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,0,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,0,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,0,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,0,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,0,TCGA-AS-3777-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Wang 2017,0,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,0,TCGA-B0-4688-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,0,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,0,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,0,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,0,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,1,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,1,TCGA-AK-3465-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,1,TCGA-AS-3777-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Wang 2017,1,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,1,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,1,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,1,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,1,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,1,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,1,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,1,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,1,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,1,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,1,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,1,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,1,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,2,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,2,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,2,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,2,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,2,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,2,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,2,TCGA-B0-4688-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Wang 2017,2,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,2,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,2,TCGA-AK-3465-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,2,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,2,TCGA-B0-5083-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,2,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,2,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,2,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,2,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,3,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,3,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,3,TCGA-AS-3777-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Wang 2017,3,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,3,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,3,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,3,TCGA-B0-5083-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,3,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,3,TCGA-B0-4688-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,3,TCGA-B0-4696-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,3,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,3,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,3,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,3,TCGA-AK-3465-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,3,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,3,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,4,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,4,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,4,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,4,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,4,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,4,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,4,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,4,TCGA-AK-3465-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,4,TCGA-AS-3777-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Wang 2017,4,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,4,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,4,TCGA-B0-5083-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Wang 2017,4,TCGA-B0-4688-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,4,TCGA-B0-4696-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,4,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Wang 2017,4,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,0,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,0,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,0,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,0,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,0,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,0,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,0,TCGA-B0-5083-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,0,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,0,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,0,TCGA-AS-3777-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Khatibi 2022,0,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,0,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,0,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,0,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,0,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,0,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,1,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,1,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,1,TCGA-AS-3777-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Khatibi 2022,1,TCGA-B0-4696-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Khatibi 2022,1,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,1,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,1,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,1,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,1,TCGA-B0-5083-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,1,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,1,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,1,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,1,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,1,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,1,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,1,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,2,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,2,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,2,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,2,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,2,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,2,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,2,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,2,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,2,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,2,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,2,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,2,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,2,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,2,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,2,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,2,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,3,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,3,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,3,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,3,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,3,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,3,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,3,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,3,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,3,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,3,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,3,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,3,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,3,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,3,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,3,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,3,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,4,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,4,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,4,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,4,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,4,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,4,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,4,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,4,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,4,TCGA-AS-3777-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Khatibi 2022,4,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,4,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,4,TCGA-B0-5083-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,4,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Khatibi 2022,4,TCGA-B0-4696-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Khatibi 2022,4,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Khatibi 2022,4,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,0,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,0,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,0,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,0,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,0,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,0,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,0,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,0,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,0,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,0,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,0,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,0,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,0,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,0,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,0,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,0,TCGA-B0-4696-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Zararsız 2017,1,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,1,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,1,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,1,TCGA-B0-4696-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Zararsız 2017,1,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,1,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,1,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,1,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,1,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,1,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,1,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,1,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,1,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,1,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,1,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,1,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,2,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,2,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,2,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,2,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,2,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,2,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,2,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,2,TCGA-B0-4696-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Zararsız 2017,2,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,2,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,2,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,2,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,2,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,2,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,2,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,2,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,3,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,3,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,3,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,3,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,3,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,3,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,3,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,3,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,3,TCGA-B0-4688-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Zararsız 2017,3,TCGA-B0-4696-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Zararsız 2017,3,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,3,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,3,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,3,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,3,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,3,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,4,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,4,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,4,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,4,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,4,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,4,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,4,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,4,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,4,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,4,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,4,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,4,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,4,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,4,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Zararsız 2017,4,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Zararsız 2017,4,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,0,TCGA-A3-3374-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Marquardt 2021,0,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,0,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,0,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,0,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,0,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,0,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,0,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,0,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,0,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,0,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,0,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,0,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,0,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,0,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,0,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,1,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,1,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,1,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,1,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,1,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,1,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,1,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,1,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,1,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,1,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,1,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,1,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,1,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,1,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,1,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,1,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,2,TCGA-A3-3374-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,2,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,2,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,2,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,2,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,2,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,2,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,2,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,2,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,2,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,2,TCGA-AS-3777-01A,KIRC,KICH,KIRP
+A-original-same-tumours,Marquardt 2021,2,TCGA-B0-5083-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,2,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,2,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,2,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,2,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,3,TCGA-A3-3374-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,3,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,3,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,3,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,3,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,3,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,3,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,3,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,3,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,3,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,3,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,3,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,3,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,3,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,3,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,3,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,4,TCGA-A3-3374-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,4,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,4,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,4,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,4,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,4,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,4,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,4,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,4,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,4,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,4,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,4,TCGA-B0-5083-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,4,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,4,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Marquardt 2021,4,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Marquardt 2021,4,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,0,TCGA-A3-3374-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,0,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,0,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,0,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,0,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,0,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,0,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,0,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,0,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,0,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,0,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,0,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,0,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,0,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,0,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,0,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,1,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,1,TCGA-AK-3465-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,1,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,1,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,1,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,1,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,1,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,1,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,1,TCGA-B0-5083-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,1,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,1,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,1,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,1,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,1,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,1,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,1,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,2,TCGA-A3-3374-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,2,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,2,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,2,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,2,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,2,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,2,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,2,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,2,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,2,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,2,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,2,TCGA-B0-5083-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,2,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,2,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,2,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,2,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,3,TCGA-A3-3374-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,3,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,3,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,3,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,3,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,3,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,3,TCGA-B0-5083-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,3,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,3,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,3,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,3,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,3,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,3,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,3,TCGA-AK-3465-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,3,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,3,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,4,TCGA-A3-3374-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,4,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,4,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,4,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,4,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,4,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,4,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,4,TCGA-AK-3465-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,4,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,4,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,4,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,4,TCGA-B0-5083-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,4,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,LR-1000,4,TCGA-B0-4696-01A,KIRC,KICH,KIRP
+A-original-same-tumours,LR-1000,4,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,LR-1000,4,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,0,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,0,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,0,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,0,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,0,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,0,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,0,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,0,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,0,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,0,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,0,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,0,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,0,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,0,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,0,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,0,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,1,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,1,TCGA-AK-3465-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,1,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,1,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,1,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,1,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,1,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,1,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,1,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,1,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,1,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,1,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,1,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,1,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,1,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,1,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,2,TCGA-A3-3374-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,2,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,2,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,2,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,2,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,2,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,2,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,2,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,2,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,2,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,2,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,2,TCGA-B0-5083-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,2,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,2,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,2,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,2,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,3,TCGA-A3-3374-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,3,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,3,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,3,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,3,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,3,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,3,TCGA-B0-5083-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,3,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,3,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,3,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,3,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,3,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,3,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,3,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,3,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,3,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,4,TCGA-A3-3374-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,4,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,4,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,4,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,4,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,4,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,4,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,4,TCGA-AK-3465-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,4,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,4,TCGA-B0-4699-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,4,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,4,TCGA-B0-5083-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,4,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,4,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-original-same-tumours,Balanced ensemble,4,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-original-same-tumours,Balanced ensemble,4,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,0,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,0,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,0,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,0,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,0,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,0,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Wang 2017,0,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,0,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,0,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Wang 2017,0,TCGA-AS-3777-01A,KIRC,KICH,KIRP
+A-revised,Wang 2017,0,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,0,TCGA-B0-4688-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,0,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,0,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Wang 2017,0,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,0,TCGA-B0-4696-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,1,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,1,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,1,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,1,TCGA-B0-4696-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,1,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,1,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,1,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,1,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Wang 2017,1,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,1,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,1,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,1,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,1,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Wang 2017,1,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Wang 2017,1,TCGA-B0-4688-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,1,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,2,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,2,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,2,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,2,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,2,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Wang 2017,2,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,2,TCGA-B0-4688-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,2,TCGA-B0-4696-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,2,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Wang 2017,2,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,2,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,2,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,2,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,2,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Wang 2017,2,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,2,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,3,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,3,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,3,TCGA-AS-3777-01A,KIRC,KICH,KIRP
+A-revised,Wang 2017,3,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,3,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Wang 2017,3,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,3,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,3,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,3,TCGA-B0-4688-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,3,TCGA-B0-4696-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,3,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,3,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Wang 2017,3,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,3,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,3,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,3,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Wang 2017,4,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,4,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,4,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,4,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Wang 2017,4,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,4,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,4,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Wang 2017,4,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,4,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,4,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,4,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Wang 2017,4,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,4,TCGA-B0-4688-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,4,TCGA-B0-4696-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,4,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Wang 2017,4,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,0,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,0,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,0,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,0,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,0,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,0,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,0,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,0,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,0,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,0,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,0,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,0,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,0,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,0,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Khatibi 2022,0,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,0,TCGA-B0-4696-01A,KIRC,KICH,KIRP
+A-revised,Khatibi 2022,1,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,1,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,1,TCGA-AS-3777-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,1,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,1,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,1,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,1,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,1,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,1,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,1,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,1,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,1,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,1,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Khatibi 2022,1,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,1,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,1,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,2,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,2,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,2,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,2,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,2,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,2,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,2,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,2,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,2,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,2,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,2,TCGA-AS-3777-01A,KIRC,KICH,KIRP
+A-revised,Khatibi 2022,2,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,2,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,2,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,2,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,2,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,3,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,3,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,3,TCGA-AS-3777-01A,KIRC,KICH,KIRP
+A-revised,Khatibi 2022,3,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,3,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,3,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,3,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,3,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,3,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,3,TCGA-B0-4696-01A,KIRC,KICH,KIRP
+A-revised,Khatibi 2022,3,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,3,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Khatibi 2022,3,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,3,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,3,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,3,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,4,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,4,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,4,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,4,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,4,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,4,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,4,TCGA-B2-3923-01B,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,4,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,4,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,4,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,4,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,4,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,4,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,4,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-revised,Khatibi 2022,4,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Khatibi 2022,4,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,0,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,0,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,0,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,0,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,0,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,0,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Zararsız 2017,0,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,0,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,0,TCGA-BP-4994-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,0,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,0,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,0,TCGA-B0-4688-01A,KIRC,KICH,KIRP
+A-revised,Zararsız 2017,0,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,0,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Zararsız 2017,0,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,0,TCGA-B0-4696-01A,KIRC,KICH,KIRP
+A-revised,Zararsız 2017,1,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,1,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,1,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,1,TCGA-B0-4696-01A,KIRC,KICH,KIRP
+A-revised,Zararsız 2017,1,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,1,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,1,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,1,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Zararsız 2017,1,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,1,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,1,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,1,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,1,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Zararsız 2017,1,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Zararsız 2017,1,TCGA-B0-4688-01A,KIRC,KICH,KIRP
+A-revised,Zararsız 2017,1,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,2,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,2,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,2,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,2,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,2,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Zararsız 2017,2,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,2,TCGA-B0-4688-01A,KIRC,KICH,KIRP
+A-revised,Zararsız 2017,2,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-revised,Zararsız 2017,2,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Zararsız 2017,2,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,2,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,2,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,2,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,2,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Zararsız 2017,2,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,2,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,3,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,3,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,3,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,3,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,3,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Zararsız 2017,3,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,3,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,3,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,3,TCGA-B0-4688-01A,KIRC,KICH,KIRP
+A-revised,Zararsız 2017,3,TCGA-B0-4696-01A,KIRC,KICH,KIRP
+A-revised,Zararsız 2017,3,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,3,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Zararsız 2017,3,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,3,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,3,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,3,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Zararsız 2017,4,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,4,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,4,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,4,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Zararsız 2017,4,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,4,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,4,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Zararsız 2017,4,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,4,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,4,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,4,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Zararsız 2017,4,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,4,TCGA-B0-4688-01A,KIRC,KICH,KIRP
+A-revised,Zararsız 2017,4,TCGA-B0-4696-01A,KIRC,KICH,KIRP
+A-revised,Zararsız 2017,4,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Zararsız 2017,4,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,0,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,0,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,0,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,0,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,0,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,0,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Marquardt 2021,0,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,0,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,0,TCGA-BP-4994-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,0,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,0,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,0,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,Marquardt 2021,0,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,0,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Marquardt 2021,0,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,0,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-revised,Marquardt 2021,1,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,1,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,1,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,1,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-revised,Marquardt 2021,1,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,1,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,1,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,1,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Marquardt 2021,1,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,1,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,1,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,1,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,1,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Marquardt 2021,1,TCGA-BP-4994-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,1,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,Marquardt 2021,1,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,2,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,2,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,2,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,2,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,2,TCGA-BP-4994-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,2,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,2,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,Marquardt 2021,2,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-revised,Marquardt 2021,2,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Marquardt 2021,2,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,2,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,2,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,2,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,2,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Marquardt 2021,2,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,2,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,3,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,3,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,3,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,3,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,3,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Marquardt 2021,3,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,3,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,3,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,3,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,Marquardt 2021,3,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-revised,Marquardt 2021,3,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,3,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Marquardt 2021,3,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,3,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,3,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,3,TCGA-BP-4994-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,4,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,4,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,4,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,4,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Marquardt 2021,4,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,4,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,4,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Marquardt 2021,4,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,4,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,4,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,4,TCGA-BP-4994-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,4,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,4,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,Marquardt 2021,4,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-revised,Marquardt 2021,4,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Marquardt 2021,4,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,LR-1000,0,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,LR-1000,0,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,LR-1000,0,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,LR-1000,0,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,LR-1000,0,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,LR-1000,0,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,LR-1000,0,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,LR-1000,0,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,LR-1000,0,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,LR-1000,0,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,LR-1000,0,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,LR-1000,0,TCGA-B0-4688-01A,KIRC,KICH,KICH
+A-revised,LR-1000,0,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,LR-1000,0,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,LR-1000,0,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,LR-1000,0,TCGA-B0-4696-01A,KIRC,KICH,KICH
+A-revised,LR-1000,1,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,LR-1000,1,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,LR-1000,1,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,LR-1000,1,TCGA-B0-4696-01A,KIRC,KICH,KICH
+A-revised,LR-1000,1,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,LR-1000,1,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,LR-1000,1,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,LR-1000,1,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,LR-1000,1,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,LR-1000,1,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,LR-1000,1,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,LR-1000,1,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,LR-1000,1,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,LR-1000,1,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,LR-1000,1,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,LR-1000,1,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,LR-1000,2,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,LR-1000,2,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,LR-1000,2,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,LR-1000,2,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,LR-1000,2,TCGA-BP-4994-01A,KIRC,KICH,KICH
+A-revised,LR-1000,2,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,LR-1000,2,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,LR-1000,2,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-revised,LR-1000,2,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,LR-1000,2,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,LR-1000,2,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,LR-1000,2,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,LR-1000,2,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,LR-1000,2,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,LR-1000,2,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,LR-1000,2,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,LR-1000,3,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,LR-1000,3,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,LR-1000,3,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,LR-1000,3,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,LR-1000,3,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,LR-1000,3,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,LR-1000,3,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,LR-1000,3,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,LR-1000,3,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,LR-1000,3,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-revised,LR-1000,3,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,LR-1000,3,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,LR-1000,3,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,LR-1000,3,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,LR-1000,3,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,LR-1000,3,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,LR-1000,4,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,LR-1000,4,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,LR-1000,4,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,LR-1000,4,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,LR-1000,4,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,LR-1000,4,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,LR-1000,4,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,LR-1000,4,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,LR-1000,4,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,LR-1000,4,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,LR-1000,4,TCGA-BP-4994-01A,KIRC,KICH,KICH
+A-revised,LR-1000,4,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,LR-1000,4,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,LR-1000,4,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-revised,LR-1000,4,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,LR-1000,4,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,0,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,0,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,0,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,0,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,0,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,0,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,0,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,0,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,0,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,0,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,0,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,0,TCGA-B0-4688-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,0,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,0,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Balanced ensemble,0,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,0,TCGA-B0-4696-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,1,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,1,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,1,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,1,TCGA-B0-4696-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,1,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,1,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,1,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,1,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,1,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,1,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,1,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,1,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,1,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Balanced ensemble,1,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,1,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,1,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,2,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,2,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,2,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,2,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,2,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,2,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,2,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,2,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,2,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,2,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,2,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,2,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,2,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,2,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Balanced ensemble,2,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,2,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,3,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,3,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,3,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,3,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,3,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,3,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,3,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,3,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,3,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,3,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,3,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,3,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Balanced ensemble,3,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,3,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,3,TCGA-BP-4334-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,3,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,4,TCGA-A3-3374-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,4,TCGA-AK-3433-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,4,TCGA-AK-3447-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,4,TCGA-B0-4821-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,4,TCGA-B0-5117-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,4,TCGA-B2-3923-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,4,TCGA-B2-3923-01B,KIRC,KICH,KICH
+A-revised,Balanced ensemble,4,TCGA-AK-3465-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,4,TCGA-AS-3777-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,4,TCGA-B0-4699-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,4,TCGA-BP-4994-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,4,TCGA-B0-5083-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,4,TCGA-B0-4688-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,4,TCGA-B0-4696-01A,KIRC,KICH,KIRC
+A-revised,Balanced ensemble,4,TCGA-AK-3440-01A,KIRC,KICH,KICH
+A-revised,Balanced ensemble,4,TCGA-BP-4334-01A,KIRC,KICH,KICH
